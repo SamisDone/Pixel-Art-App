@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Art Doodle Pad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar with tools -->
+        <div class="sidebar">
+            <h1>🎨 Pixel Art</h1>
+
+            <div class="tool-section">
+                <h3>Color Picker</h3>
+                <div class="color-palette">
+                    <button class="color-btn" data-color="#FFB3BA" style="background-color: #FFB3BA;"></button>
+                    <button class="color-btn" data-color="#FFDFBA" style="background-color: #FFDFBA;"></button>
+                    <button class="color-btn" data-color="#FFFFBA" style="background-color: #FFFFBA;"></button>
+                    <button class="color-btn" data-color="#BAFFC9" style="background-color: #BAFFC9;"></button>
+                    <button class="color-btn" data-color="#BAE1FF" style="background-color: #BAE1FF;"></button>
+                    <button class="color-btn" data-color="#C7BAFF" style="background-color: #C7BAFF;"></button>
+                    <button class="color-btn" data-color="#FFBAF8" style="background-color: #FFBAF8;"></button>
+                    <button class="color-btn active" data-color="#2D3748" style="background-color: #2D3748;"></button>
+                    <button class="color-btn" data-color="#E53E3E" style="background-color: #E53E3E;"></button>
+                    <button class="color-btn" data-color="#3182CE" style="background-color: #3182CE;"></button>
+                    <button class="color-btn" data-color="#38A169" style="background-color: #38A169;"></button>
+                    <button class="color-btn" data-color="#D69E2E" style="background-color: #D69E2E;"></button>
+                    <!-- Additional colors row 1 -->
+                    <button class="color-btn" data-color="#F56565" style="background-color: #F56565;"></button>
+                    <button class="color-btn" data-color="#ED8936" style="background-color: #ED8936;"></button>
+                    <button class="color-btn" data-color="#F6E05E" style="background-color: #F6E05E;"></button>
+                    <button class="color-btn" data-color="#48BB78" style="background-color: #48BB78;"></button>
+                    <button class="color-btn" data-color="#4299E1" style="background-color: #4299E1;"></button>
+                    <button class="color-btn" data-color="#9F7AEA" style="background-color: #9F7AEA;"></button>
+                    <button class="color-btn" data-color="#ED64A6" style="background-color: #ED64A6;"></button>
+                    <button class="color-btn" data-color="#4A5568" style="background-color: #4A5568;"></button>
+                    <button class="color-btn" data-color="#718096" style="background-color: #718096;"></button>
+                    <button class="color-btn" data-color="#A0AEC0" style="background-color: #A0AEC0;"></button>
+                    <button class="color-btn" data-color="#CBD5E0" style="background-color: #CBD5E0;"></button>
+                    <button class="color-btn" data-color="#E2E8F0" style="background-color: #E2E8F0;"></button>
+                    <!-- Additional colors row 2 -->
+                    <button class="color-btn" data-color="#FC8181" style="background-color: #FC8181;"></button>
+                    <button class="color-btn" data-color="#F6AD55" style="background-color: #F6AD55;"></button>
+                    <button class="color-btn" data-color="#F6E05E" style="background-color: #F6E05E;"></button>
+                    <button class="color-btn" data-color="#68D391" style="background-color: #68D391;"></button>
+                    <button class="color-btn" data-color="#63B3ED" style="background-color: #63B3ED;"></button>
+                    <button class="color-btn" data-color="#B794F6" style="background-color: #B794F6;"></button>
+                    <button class="color-btn" data-color="#F687B3" style="background-color: #F687B3;"></button>
+                    <button class="color-btn" data-color="#1A202C" style="background-color: #1A202C;"></button>
+                    <button class="color-btn" data-color="#2D3748" style="background-color: #2D3748;"></button>
+                    <button class="color-btn" data-color="#4A5568" style="background-color: #4A5568;"></button>
+                    <button class="color-btn" data-color="#718096" style="background-color: #718096;"></button>
+                    <button class="color-btn" data-color="#A0AEC0" style="background-color: #A0AEC0;"></button>
+                </div>
+                <input type="color" id="custom-color" class="custom-color-picker">
+            </div>
+
+            <div class="tool-section">
+                <h3>Tools</h3>
+                <button class="tool-btn" id="pen-tool">
+                    ✏️ Pen
+                </button>
+                <button class="tool-btn" id="eraser-tool">
+                    🧽 Eraser
+                </button>
+                <button class="tool-btn" id="fill-tool">
+                    🪣 Fill
+                </button>
+            </div>
+
+            <div class="tool-section">
+                <h3>Actions</h3>
+                <button class="tool-btn secondary" id="clear-btn">
+                    🗑️ Clear All
+                </button>
+                <button class="tool-btn secondary" id="export-btn">
+                    💾 Export
+                </button>
+            </div>
+
+            <div class="tool-section">
+                <h3>Grid Size</h3>
+                <select id="grid-size">
+                    <option value="16">16x16</option>
+                    <option value="24" selected>24x24</option>
+                    <option value="32">32x32</option>
+                    <option value="48">48x48</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Main canvas area -->
+        <div class="canvas-container">
+            <div class="canvas-header">
+                <button id="toggle-grid" class="grid-toggle">Show Grid</button>
+            </div>
+            <div class="pixel-grid" id="pixel-grid"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
